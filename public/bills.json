@@ -1,0 +1,163 @@
+[
+	{
+	  "id": 1,
+	  "bill_type": "electricity",
+	  "icon": "https://alicebluewebsite.s3.ap-south-1.amazonaws.com/wp-content/uploads/2024/08/16034857/Power-Grid-Corporation-of-India-Ltd.-Fundamental-Analysis-05.jpg",
+	  "organization": "PowerGrid",
+	  "amount": 2200,
+	  "due_date": "01 Jan, 2026 12:00 PM"
+	},
+	{
+	  "id": 2,
+	  "bill_type": "gas",
+	  "icon": "https://brandongaille.com/wp-content/uploads/2013/07/Amoco-Company-Logo.jpg",
+	  "organization": "Amoco",
+	  "amount": 1488,
+	  "due_date": "03 Jan, 2026 02:30 PM"
+	},
+	{
+	  "id": 3,
+	  "bill_type": "water",
+	  "icon": "https://lh3.googleusercontent.com/proxy/JDBoCrFujscUnoh0A6PXCt1JrKAKKN6eodFX1FLCtAgKGCZfHRFgXF__7aRuimh4XM542e_H2CP5dRk3fuPs-N0JxJSQX_DiJBsepf_iJ6a6hnZdE0ymywy8P1LQGm7U5AQvMsorfpXEZNDPPsClNaJuNIBcFNeU6g",
+	  "organization": "AquaPure",
+	  "amount": 890,
+	  "due_date": "05 Jan, 2026 09:45 AM"
+	},
+	{
+	  "id": 4,
+	  "bill_type": "internet",
+	  "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjDUOAH4ta7GbKRxfkiJiWovWQikf35uGOVQ&s",
+	  "organization": "NetWorld",
+	  "amount": 1500,
+	  "due_date": "07 Jan, 2026 11:15 AM"
+	},
+	{
+	  "id": 5,
+	  "bill_type": "mobile",
+	  "icon": "https://i.pinimg.com/736x/c4/f3/7e/c4f37e34960553cd69705063723499ff.jpg",
+	  "organization": "CellCom",
+	  "amount": 599,
+	  "due_date": "09 Jan, 2026 04:00 PM"
+	},
+	{
+	  "id": 6,
+	  "bill_type": "electricity",
+	  "icon": "https://media.licdn.com/dms/image/v2/C4E1BAQF4_Gsz5W6IFw/company-background_10000/company-background_10000/0/1584499380031/the_energylink_llc_cover?e=2147483647&v=beta&t=pVhC6QuBf2g3Bdo-V-kPSMLk4N03hqy1kHpVcPvCskA",
+	  "organization": "EnergyLink",
+	  "amount": 2450,
+	  "due_date": "11 Jan, 2026 01:30 PM"
+	},
+	{
+	  "id": 7,
+	  "bill_type": "gas",
+	  "icon": "https://i.ytimg.com/vi/KMRa6YDkc8A/maxresdefault.jpg",
+	  "organization": "GasHub",
+	  "amount": 1300,
+	  "due_date": "13 Jan, 2026 10:00 AM"
+	},
+	{
+	  "id": 8,
+	  "bill_type": "water",
+	  "icon": "https://i.vimeocdn.com/video/1599354699-ff555384e8d57d55b61f8ed3c0e5142ac4c97bd0ce0ef2d13228183387e1d9fb-d",
+	  "organization": "BlueWater Co.",
+	  "amount": 870,
+	  "due_date": "15 Jan, 2026 03:45 PM"
+	},
+	{
+	  "id": 9,
+	  "bill_type": "internet",
+	  "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9TrUZgaHTm9N81Oq6Y6iq6ID22FtfPReo716DFUuiXdMbNdqriYhYt71dUtxfaHNcLX0&usqp=CAU",
+	  "organization": "SpeedNet",
+	  "amount": 1700,
+	  "due_date": "17 Jan, 2026 05:00 PM"
+	},
+	{
+	  "id": 10,
+	  "bill_type": "mobile",
+	  "icon": "https://www.logogallery.net/wp-content/uploads/2020/11/a5a6e1d8dac287b4939194cf6c65e6e8.png",
+	  "organization": "TalkMore",
+	  "amount": 450,
+	  "due_date": "19 Jan, 2026 01:00 PM"
+	},
+	{
+	  "id": 11,
+	  "bill_type": "electricity",
+	  "icon": "https://media.istockphoto.com/id/1413606069/vector/lighthouse-logo-design-searchlight-beacon-tower-island-simple-style-logo-inspiration.jpg?s=612x612&w=0&k=20&c=L4OftM1T9m1daNX23gItJWXn6V0ol074GMCsyZilwLM=",
+	  "organization": "LightHouse",
+	  "amount": 2600,
+	  "due_date": "21 Jan, 2026 11:00 AM"
+	},
+	{
+	  "id": 12,
+	  "bill_type": "gas",
+	  "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOUFQy-5D0EPnx_7XMhnfl0wJ070BA3ISmY2SuJE6mxO-hAZ5fO0TLip8zPVqC4GX51Xk&usqp=CAU",
+	  "organization": "MegaGas",
+	  "amount": 1250,
+	  "due_date": "23 Jan, 2026 02:00 PM"
+	},
+	{
+	  "id": 13,
+	  "bill_type": "water",
+	  "icon": "https://dypdvfcjkqkg2.cloudfront.net/large/113067-9354.png",
+	  "organization": "CrystalWater",
+	  "amount": 950,
+	  "due_date": "25 Jan, 2026 03:00 PM"
+	},
+	{
+	  "id": 14,
+	  "bill_type": "internet",
+	  "icon": "https://fiverr-res.cloudinary.com/images/t_main1,q_auto,f_auto,q_auto,f_auto/gigs2/114959257/original/56b96deddce9969692f63cbd65700e24d8c4a0a2/make-design-a-high-quality-internet-service-logo-for-your-construction-company.jpg",
+	  "organization": "SkyFiber",
+	  "amount": 2000,
+	  "due_date": "27 Jan, 2026 04:00 PM"
+	},
+	{
+	  "id": 15,
+	  "bill_type": "electricity",
+	  "icon": "https://cdn-icons-png.flaticon.com/512/1698/1698535.png",
+	  "organization": "VoltEnergy",
+	  "amount": 2300,
+	  "due_date": "29 Jan, 2026 10:00 AM"
+	},
+	{
+	  "id": 16,
+	  "bill_type": "mobile",
+	  "icon": "https://cdn-icons-png.flaticon.com/512/189/189665.png",
+	  "organization": "MobileMax",
+	  "amount": 650,
+	  "due_date": "31 Jan, 2026 12:00 PM"
+	},
+	{
+	  "id": 17,
+	  "bill_type": "internet",
+	  "icon": "https://cdn-icons-png.flaticon.com/512/4149/4149676.png",
+	  "organization": "FiberWorld",
+	  "amount": 1800,
+	  "due_date": "02 Feb, 2026 02:30 PM"
+	},
+	{
+	  "id": 18,
+	  "bill_type": "gas",
+	  "icon": "https://cdn-icons-png.flaticon.com/512/2707/2707982.png",
+	  "organization": "PureGas",
+	  "amount": 1400,
+	  "due_date": "04 Feb, 2026 09:30 AM"
+	},
+	{
+	  "id": 19,
+	  "bill_type": "water",
+	  "icon": "https://cdn-icons-png.flaticon.com/512/1226/1226417.png",
+	  "organization": "FreshFlow",
+	  "amount": 920,
+	  "due_date": "06 Feb, 2026 11:45 AM"
+	},
+	{
+	  "id": 20,
+	  "bill_type": "electricity",
+	  "icon": "https://cdn-icons-png.flaticon.com/512/919/919842.png",
+	  "organization": "ElectroWave",
+	  "amount": 2100,
+	  "due_date": "08 Feb, 2026 01:15 PM"
+	}
+  ]
+  

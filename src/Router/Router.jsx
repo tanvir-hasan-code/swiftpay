@@ -2,8 +2,8 @@ import { createBrowserRouter } from "react-router";
 import Root from "../Root/Root";
 import Home from '../Components/Home/Home'
 import Bills from "../Components/Bills/Bills";
-import Login from "../Components/SignInorSignUp/Login/Login";
-import Register from "../Components/SignInorSignUp/Register/Register";
+import Login from "../Components/SignInOrSignUp/Login/Login";
+import Register from "../Components/SignInOrSignUp/Register/Register";
 
 const router = createBrowserRouter([
 	{

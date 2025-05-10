@@ -26,8 +26,8 @@ const AuthProvider = ({ children }) => {
     return signInWithEmailAndPassword(auth, email, password);
   };
 	const signInGoogle = () => {
-	  return signInWithPopup(auth, googleProvider)
-  }
+		return signInWithPopup(auth, googleProvider)
+	};
   const logOut = () => {
     return signOut(auth);
   };

@@ -1,6 +1,7 @@
 import React from 'react';
 import NavbarOption from './NavbarOption';
 import { Link } from 'react-router';
+import logo from '../../assets/logo.png'
 
 const Navbar = () => {
 	return (
@@ -16,7 +17,10 @@ const Navbar = () => {
         <NavbarOption/>
       </ul>
     </div>
-    <a className="btn btn-ghost text-2xl text-green-500 font-bold">Pay Bills</a>
+        <div className='flex items-center'>
+          <img className='w-8 md:w-9 lg:w-10 rounded-full' src={logo} alt="Logo-Image" />
+        <a className="btn btn-ghost text-2xl text-green-500 font-bold">SwiftPay</a>
+    </div>
   </div>
   <div className="navbar-center hidden lg:flex">
     <ul className="menu menu-horizontal px-1">

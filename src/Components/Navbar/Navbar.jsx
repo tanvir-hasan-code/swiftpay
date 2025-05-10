@@ -27,9 +27,9 @@ const Navbar = () => {
     <NavbarOption/>
     </ul>
   </div>
-  <div className="navbar-end flex gap-2">
-    <Link className='btn bg-green-500 text-white'>Register</Link>
-    <Link className='btn bg-green-500 text-white'>Login</Link>
+      <div className="navbar-end flex gap-2">
+    <Link className='btn bg-green-500 text-white' to={'/register'}>Register</Link>
+    <Link className='btn bg-green-500 text-white' to={'/login'}>Login</Link>
   </div>
 </div>
 	);

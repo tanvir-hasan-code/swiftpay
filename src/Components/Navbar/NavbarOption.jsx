@@ -4,7 +4,7 @@ import './NavbarOption.css'
 
 const NavbarOption = () => {
 	return (
-		<div className='flex gap-4 text-xl'>
+		<div className='grid md:flex md:gap-4  text-xl'>
 			<NavLink to={'/'}>Home</NavLink>
 			<NavLink to={'/bills'}>Bills</NavLink>
 			<NavLink to={'/profile'}>Profile</NavLink>

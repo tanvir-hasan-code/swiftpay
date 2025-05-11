@@ -2,8 +2,9 @@ import { createBrowserRouter } from "react-router";
 import Root from "../Root/Root";
 import Home from '../Components/Home/Home'
 import Bills from "../Components/Bills/Bills";
-import Login from "../Components/SignInOrSignUp/Login/Login";
+import Login from "../Components/SignInorSignUp/Login/Login";
 import Register from "../Components/SignInOrSignUp/Register/Register";
+import Profile from "../Pages/Profile/Profile";
 
 const router = createBrowserRouter([
 	{
@@ -25,6 +26,10 @@ const router = createBrowserRouter([
 			{
 				path: '/register',
 				Component: Register
+			},
+			{
+				path: '/profile',
+				Component: Profile
 			},
 			{
 				path: "/*",

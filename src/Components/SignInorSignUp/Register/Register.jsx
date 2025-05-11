@@ -1,20 +1,44 @@
-import React, { use } from "react";
-import { Link } from "react-router";
+import React, { useContext, useState } from "react";
+import { Link, useNavigate } from "react-router";
 import { AuthContext } from "../../../firebaseAuth/AuthContext";
+import { toast, ToastContainer } from "react-toastify";
+import { updateProfile } from "firebase/auth";
 
 const Register = () => {
-  const { createUser,signInGoogle } = use(AuthContext);
+  const { createUser, signInGoogle } = useContext(AuthContext);
+  const [error, setError] = useState('')
+  const navigate = useNavigate();
+
   const handleRegisterForm = (e) => {
     e.preventDefault();
+    setError('')
+    const name = e.target.name.value;
+    const photo = e.target.photo.value;
     const email = e.target.email.value;
     const password = e.target.password.value;
     createUser(email, password)
-      .then((result) => console.log(result))
-      .catch((error) => console.log(error));
+      .then((result) => {
+        const user = result.user;
+        console.log(result)
+        updateProfile(user, {
+          displayName: name,
+          photoURL: photo
+        }).then(() => {
+          toast('Registration Successfully!')
+          navigate('/')
+        }).catch(error => {
+          toast.error('Profile Update Failed')
+          setError(error.message)
+        })
+      })
+      .catch((error) => setError(error.message));
   };
   const handleSignInGoogle = () => {
-    signInGoogle().then(result => console.log(result)
-    ).catch(error =>console.log(error))
+    signInGoogle().then(result => {
+      console.log(result)
+      toast('Registration   Successfully!')
+    }
+    ).catch((error) => setError(error.message));
   }
 
   return (
@@ -26,9 +50,10 @@ const Register = () => {
           </h1>
           <form onSubmit={handleRegisterForm} className="fieldset">
             <label className="label">Name</label>
-            <input type="text" className="input" placeholder="Name" required />
+            <input name="name" type="text" className="input" placeholder="Name" required />
             <label className="label">PhotoURL</label>
             <input
+              name="photo"
               type="text"
               className="input"
               placeholder="PhotoURL"
@@ -53,6 +78,9 @@ const Register = () => {
               pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{6,}"
               title="Must be more than 6 characters, including number, lowercase letter, uppercase letter"
             />
+            {error && (
+            <p className="text-red-500 text-center mb-4">{error}</p>
+          )}
             <button className="btn bg-green-400 text-white font-bold mt-4">
               Register
             </button>
@@ -98,6 +126,7 @@ const Register = () => {
           Continue to Google
         </button>
       </div>
+      <ToastContainer/>
     </div>
   );
 };

@@ -5,10 +5,11 @@ import logo from "../../assets/logo.png";
 import { AuthContext } from "../../firebaseAuth/AuthContext";
 
 const Navbar = () => {
-  const { user,logOut } = use(AuthContext);
+  const { user, logOut } = use(AuthContext);
+  const photo = user?.photoURL || 'No-userPhoto'
 
   return (
-    <div className="navbar bg-base-100 shadow-sm">
+    <div className="navbar bg-base-100 shadow-sm pr-3 lg:px-5">
       <div className="navbar-start">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -53,7 +54,26 @@ const Navbar = () => {
       </div>
       <div className="navbar-end ">
         {user ? (
-          <button onClick={()=>{logOut()}} className="btn btn-warning">SignOut</button>
+          <div className="dropdown dropdown-end">
+            <div tabIndex={0} role="button">
+              <div className="avatar">
+                <div className="ring-primary ring-offset-base-100 w-10 rounded-full ring-2 ring-offset-2">
+                  <img src={photo} />
+                </div>
+              </div>
+            </div>
+            <ul
+              tabIndex={0}
+              className="dropdown-content menu bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm"
+            >
+              <li>
+                <p className="text-xl">Balance: <span className="font-bold">10000 $</span></p>
+              </li>
+              <li>
+              <button onClick={()=>{logOut()}} className="btn btn-warning">SignOut</button>
+              </li>
+            </ul>
+          </div>
         ) : (
           <span className="flex gap-2">
             <Link className="btn bg-green-500 text-white" to={"/register"}>

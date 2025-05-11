@@ -3,19 +3,35 @@ import { AuthContext } from "../../firebaseAuth/AuthContext";
 import { MdVerified } from "react-icons/md";
 import { IoIosWarning } from "react-icons/io";
 import { FaPen } from "react-icons/fa";
+import { CiWarning } from "react-icons/ci";
+import { toast, ToastContainer } from "react-toastify";
 
 const Profile = () => {
-  const { user } = use(AuthContext);
-  console.log(user);
+  const { user, verifiedEmail } = use(AuthContext);
 
   const displayName = user?.displayName || "Anonymous";
   const email = user?.email || "No Email";
   const emailVerified = user?.emailVerified || false;
-  const photoURL = user?.photoURL || "No-Photo";
+  const photoURL = user?.photoURL || "https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png";
+
+  const handleVerifiedEmail = () => {
+    verifiedEmail()
+      .then(() => {
+        toast("Email verification sent!");
+      })
+      .catch((error) => {
+        if (error.code === "auth/too-many-requests") {
+          toast.error("Too many requests. Please try again later.");
+        } else {
+          toast.error("Failed to send verification email.");
+        }
+        console.error(error);
+      });
+  };
 
   return (
     <div className="flex justify-center bg-base-300 min-h-screen ">
-      <div className="p-32 space-y-5  bg-base-100 border border-green-500 h-fit my-auto  rounded-2xl shadow-2xl">
+      <div className="p-18 md:p-24 lg:p-32 space-y-5  bg-base-100 border border-green-500 h-fit my-auto  rounded-2xl shadow-2xl">
         <div className="flex justify-center">
           <div className="avatar avatar-online">
             <div className="ring-primary ring-offset-base-100 w-24 rounded-full ring-2 ring-offset-2">
@@ -36,9 +52,18 @@ const Profile = () => {
               </span>
             )}
           </p>
-			  </div>
-			  <button className="btn btn-success flex mx-auto"><FaPen/> Edit Profile</button>
+        </div>
+        {emailVerified ? (
+          <button className="btn btn-success flex mx-auto">
+            <FaPen /> Edit Profile
+          </button>
+        ) : (
+          <button onClick={handleVerifiedEmail} className="btn btn-warning">
+            <CiWarning /> Verified Your Email
+          </button>
+        )}
       </div>
+      <ToastContainer />
     </div>
   );
 };

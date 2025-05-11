@@ -1,17 +1,26 @@
 import React, { use } from "react";
-import { Link } from "react-router";
+import { Link, useNavigate } from "react-router";
 import { AuthContext } from "../../../firebaseAuth/AuthContext";
+import { toast, ToastContainer } from "react-toastify";
 
 const Login = () => {
   const { signInUser, signInGoogle } = use(AuthContext);
+  const Navigate = useNavigate();
 
   const handleLoginForm = (e) => {
     e.preventDefault();
     const email = e.target.email.value;
     const password = e.target.password.value;
     signInUser(email, password)
-      .then((result) => console.log(result))
-      .catch((error) => console.log(error));
+      .then((result) => {
+        console.log(result)
+        toast('User Login Successfully!')
+        setTimeout(()=>Navigate('/'), 2000)
+      })
+      .catch((error) => {
+          toast.error("Invalid Login Information.");
+        console.error(error);
+      });
   };
   const handleLoginWithGoogle = () => {
     signInGoogle()
@@ -42,7 +51,7 @@ const Login = () => {
               placeholder="Password"
             />
             <div>
-              <a className="link link-hover">Forgot password?</a>
+              <Link to={'/login/resetpassword'} className="link link-hover">Forgot password?</Link>
             </div>
             <button className="btn bg-green-400 text-white font-bold mt-4">
               Login
@@ -89,6 +98,7 @@ const Login = () => {
           Login with Google
         </button>
       </div>
+      <ToastContainer/>
     </div>
   );
 };

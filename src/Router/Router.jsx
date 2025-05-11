@@ -2,9 +2,10 @@ import { createBrowserRouter } from "react-router";
 import Root from "../Root/Root";
 import Home from '../Components/Home/Home'
 import Bills from "../Components/Bills/Bills";
-import Login from "../Components/SignInorSignUp/Login/Login";
-import Register from "../Components/SignInOrSignUp/Register/Register";
+import Register from "../Components/signInOrSignUp/Register/Register";
 import Profile from "../Pages/Profile/Profile";
+import ForgetPassword from "../Components/signInOrSignUp/ForgetPassword/ForgetPassword";
+import Login from '../Components/signInOrSignUp/Login/Login'
 
 const router = createBrowserRouter([
 	{
@@ -30,6 +31,10 @@ const router = createBrowserRouter([
 			{
 				path: '/profile',
 				Component: Profile
+			},
+			{
+				path: '/login/resetpassword',
+				Component: ForgetPassword
 			},
 			{
 				path: "/*",

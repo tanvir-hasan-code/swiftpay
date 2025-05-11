@@ -5,6 +5,8 @@ import {
   createUserWithEmailAndPassword,
   GoogleAuthProvider,
   onAuthStateChanged,
+  sendEmailVerification,
+  sendPasswordResetEmail,
   signInWithEmailAndPassword,
   signInWithPopup,
   signOut,
@@ -27,7 +29,13 @@ const AuthProvider = ({ children }) => {
   };
 	const signInGoogle = () => {
 		return signInWithPopup(auth, googleProvider)
-	};
+  };
+  const verifiedEmail = () => {
+    return sendEmailVerification(auth.currentUser)
+  };
+  const forgetPassword = (email) => {
+    return sendPasswordResetEmail(auth, email)
+  }
   const logOut = () => {
     return signOut(auth);
   };
@@ -36,7 +44,9 @@ const AuthProvider = ({ children }) => {
     user,
     createUser,
     signInUser,
-	signInGoogle,
+    signInGoogle,
+    verifiedEmail,
+    forgetPassword,
     logOut,
     loading,
   };

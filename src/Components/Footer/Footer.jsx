@@ -47,7 +47,7 @@ const Footer = () => {
     </div>
   </nav>
   <aside>
-    <p>Copyright © {new Date().getFullYear()} - All right reserved by Pay-Bills Co.</p>
+    <p>Copyright © {new Date().getFullYear()} - All right reserved by SwiftPay.</p>
   </aside>
 </footer>
 	);

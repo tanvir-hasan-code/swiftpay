@@ -5,6 +5,7 @@ import { IoIosWarning } from "react-icons/io";
 import { FaPen } from "react-icons/fa";
 import { CiWarning } from "react-icons/ci";
 import { toast, ToastContainer } from "react-toastify";
+import { Link } from "react-router";
 
 const Profile = () => {
   const { user, verifiedEmail } = use(AuthContext);
@@ -54,9 +55,9 @@ const Profile = () => {
           </p>
         </div>
         {emailVerified ? (
-          <button className="btn btn-success flex mx-auto">
+          <Link to={'/profile/update'} className="btn btn-success w-fit flex mx-auto">
             <FaPen /> Edit Profile
-          </button>
+          </Link>
         ) : (
           <button onClick={handleVerifiedEmail} className="btn btn-warning">
             <CiWarning /> Verified Your Email

@@ -6,6 +6,8 @@ import Register from "../Components/signInOrSignUp/Register/Register";
 import Profile from "../Pages/Profile/Profile";
 import ForgetPassword from "../Components/signInOrSignUp/ForgetPassword/ForgetPassword";
 import Login from '../Components/signInOrSignUp/Login/Login'
+import PrivateRoutes from "../Layouts/PrivateRoutes/PrivateRoutes";
+import UpdateProfile from "../Pages/Profile/UpdateProfile";
 
 const router = createBrowserRouter([
 	{
@@ -18,7 +20,7 @@ const router = createBrowserRouter([
 			},
 			{
 				path: '/bills',
-				Component: Bills
+				element: <PrivateRoutes><Bills/></PrivateRoutes>
 			},
 			{
 				path: '/login',
@@ -30,11 +32,15 @@ const router = createBrowserRouter([
 			},
 			{
 				path: '/profile',
-				Component: Profile
+				element: <PrivateRoutes><Profile/></PrivateRoutes>
 			},
 			{
 				path: '/login/resetpassword',
 				Component: ForgetPassword
+			},
+			{
+				path: '/profile/update',
+				element: <PrivateRoutes><UpdateProfile/></PrivateRoutes>
 			},
 			{
 				path: "/*",

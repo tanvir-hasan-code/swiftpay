@@ -6,7 +6,7 @@ import { AuthContext } from "../../firebaseAuth/AuthContext";
 
 const Navbar = () => {
   const { user, logOut } = use(AuthContext);
-  const photo = user?.photoURL || 'No-userPhoto'
+  const photo = user?.photoURL || 'https://bauerglobalbrigades.wordpress.com/wp-content/uploads/2018/10/no-photo7.png'
 
   return (
     <div className="navbar bg-base-100 shadow-sm pr-3 lg:px-5">

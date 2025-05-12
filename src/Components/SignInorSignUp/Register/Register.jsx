@@ -25,10 +25,11 @@ const Register = () => {
           photoURL: photo
         }).then(() => {
           toast('Registration Successfully!')
-          navigate('/')
+          window.location.reload();
+          setTimeout(() => navigate('/'), 2000)
         }).catch(error => {
           toast.error('Profile Update Failed')
-          setError(error.message)
+          setError(error.message);
         })
       })
       .catch((error) => setError(error.message));

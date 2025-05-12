@@ -7,7 +7,7 @@ const PrivateRoutes = ({children}) => {
   const location = useLocation();
   if (loading) {
     return (
-      <span className="loading size-20 min-h-screen mx-auto flex loading-spinner text-accent"></span>
+      <span className="loading size-10 min-h-screen mx-auto flex loading-spinner text-accent"></span>
     );
   }
   if (!user) {

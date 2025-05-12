@@ -1,11 +1,12 @@
-import React, { use } from "react";
+import React, { use, useState } from "react";
 import { Link, useNavigate } from "react-router";
 import { AuthContext } from "../../../firebaseAuth/AuthContext";
 import { toast, ToastContainer } from "react-toastify";
 
 const Login = () => {
   const { signInUser, signInGoogle } = use(AuthContext);
-  const Navigate = useNavigate();
+  const navigate = useNavigate();
+  const [error, setError] = useState('')
 
   const handleLoginForm = (e) => {
     e.preventDefault();
@@ -15,17 +16,20 @@ const Login = () => {
       .then((result) => {
         console.log(result)
         toast('User Login Successfully!')
-        setTimeout(()=>Navigate('/'), 2000)
+        setTimeout(()=>navigate('/'), 2000)
       })
       .catch((error) => {
           toast.error("Invalid Login Information.");
-        console.error(error);
+        setError(error.message)
       });
   };
   const handleLoginWithGoogle = () => {
     signInGoogle()
-      .then((result) => console.log(result))
-      .catch((error) => console.log(error));
+      .then((result) => {
+        toast('Google Login Successfully'+ result.user.displayName);
+        setTimeout(() => navigate('/'), 2000);
+      })
+      .catch((error) => setError(error.message));
   };
 
   return (
@@ -53,6 +57,9 @@ const Login = () => {
             <div>
               <Link to={'/login/resetpassword'} className="link link-hover">Forgot password?</Link>
             </div>
+            {
+              error && <p className="text-red-400">{error}</p>
+            }
             <button className="btn bg-green-400 text-white font-bold mt-4">
               Login
             </button>

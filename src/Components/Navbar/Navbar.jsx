@@ -58,7 +58,7 @@ const Navbar = () => {
             <div tabIndex={0} role="button">
               <div className="avatar">
                 <div className="ring-primary ring-offset-base-100 w-10 rounded-full ring-2 ring-offset-2">
-                  <img src={photo} />
+                  <img src={photo} alt="No-Photo"/>
                 </div>
               </div>
             </div>

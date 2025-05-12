@@ -3,8 +3,9 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Autoplay } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
-import { toast } from "react-hot-toast";
-import { ToastContainer } from "react-toastify";
+import { ToastContainer, toast } from "react-toastify";
+import { Link } from "react-router";
+import 'react-toastify/dist/ReactToastify.css';
 
 const MySlider = () => {
   const [data, setData] = useState([]);
@@ -37,13 +38,15 @@ const MySlider = () => {
               />
               
               {/* Gradient Overlay */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+              <div className="absolute inset-0 bg-black/60"></div>
 
               {/* Centered Title */}
-              <div className="absolute inset-0 flex items-center justify-center">
-                <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white text-center px-4">
+              <div className="absolute inset-0 flex flex-col items-center justify-center space-y-1 md:space-y-5 lg:space-y-8">
+                <h2 className="text-2xl md:text-5xl w-[300px] md:w-[600px] lg:w-[800px]  lg:text-6xl font-bold text-white text-center px-4">
                   {slide.title}
-                </h2>
+						</h2>
+						<p className=" text-[.5rem]  md:text-sm  lg:text-xl text-gray-300 w-[300px] md:w-[600px] lg:w-[800px] text-center ">Pay your electricity, gas, water, and internet bills instantly with SwiftPay. Experience fast, secure, and hassle-free transactions anytime. Save your valuable time and manage all your payments in one place. SwiftPay makes your life easier, smarter, and stress-free — all with just a single click.</p>
+						<Link className="btn btn-secondary btn-sm md:btn-md lg:btn-lg" to={'/bills'}>Bill Pay now</Link>
               </div>
             </div>
           </SwiperSlide>

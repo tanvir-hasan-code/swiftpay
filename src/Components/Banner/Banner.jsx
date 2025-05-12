@@ -7,12 +7,12 @@ const Banner = () => {
 
   const { loading } = use(AuthContext);
   if (loading) {
-    return <span className='loading loading-spinner text-accent flex mx-auto size-10  items-center min-h-screen'></span>
+    return <span className='loading loading-spinner text-accent flex mx-auto size-10  items-center '></span>
   }
 
 
 	return (
-    <div className='min-h-screen'>
+    <div >
       <MySlider/>
     </div>
 	);

@@ -18,7 +18,7 @@
 	{
 	  "id": 3,
 	  "bill_type": "water",
-	  "icon": "https://lh3.googleusercontent.com/proxy/JDBoCrFujscUnoh0A6PXCt1JrKAKKN6eodFX1FLCtAgKGCZfHRFgXF__7aRuimh4XM542e_H2CP5dRk3fuPs-N0JxJSQX_DiJBsepf_iJ6a6hnZdE0ymywy8P1LQGm7U5AQvMsorfpXEZNDPPsClNaJuNIBcFNeU6g",
+	  "icon": "https://aquapure.ae/wp-content/uploads/2021/03/Aquapure.jpg",
 	  "organization": "AquaPure",
 	  "amount": 890,
 	  "due_date": "05 Jan, 2026 09:45 AM"
@@ -122,7 +122,7 @@
 	{
 	  "id": 16,
 	  "bill_type": "mobile",
-	  "icon": "https://cdn-icons-png.flaticon.com/512/189/189665.png",
+	  "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdf2Cn7V0_Nt7tseIben_x7zIdhzLvEOnRnw&s",
 	  "organization": "MobileMax",
 	  "amount": 650,
 	  "due_date": "31 Jan, 2026 12:00 PM"
@@ -130,7 +130,7 @@
 	{
 	  "id": 17,
 	  "bill_type": "internet",
-	  "icon": "https://cdn-icons-png.flaticon.com/512/4149/4149676.png",
+	  "icon": "https://play-lh.googleusercontent.com/jTuGrrbg-UzyODzlrlybe94IxQL1rw6ron46okgnbT3aLn46WfZ5i-3Qd70kV0eElUFY",
 	  "organization": "FiberWorld",
 	  "amount": 1800,
 	  "due_date": "02 Feb, 2026 02:30 PM"
@@ -138,7 +138,7 @@
 	{
 	  "id": 18,
 	  "bill_type": "gas",
-	  "icon": "https://cdn-icons-png.flaticon.com/512/2707/2707982.png",
+	  "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEPNTnTYy-esZQrOcpnVkxSwbd00f1uFZ78yFGI8y6k-hlAki9v-P_LaHINemY8_3TLFo&usqp=CAU",
 	  "organization": "PureGas",
 	  "amount": 1400,
 	  "due_date": "04 Feb, 2026 09:30 AM"
@@ -146,7 +146,7 @@
 	{
 	  "id": 19,
 	  "bill_type": "water",
-	  "icon": "https://cdn-icons-png.flaticon.com/512/1226/1226417.png",
+	  "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb2FyOBwOasbxjw8vP0MfkZtv5qmm1wkmZLQ&s",
 	  "organization": "FreshFlow",
 	  "amount": 920,
 	  "due_date": "06 Feb, 2026 11:45 AM"
@@ -154,7 +154,7 @@
 	{
 	  "id": 20,
 	  "bill_type": "electricity",
-	  "icon": "https://cdn-icons-png.flaticon.com/512/919/919842.png",
+	  "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSaLagCvpfTpL3QDmacp7sKvSPndEvtVu6MA&s",
 	  "organization": "ElectroWave",
 	  "amount": 2100,
 	  "due_date": "08 Feb, 2026 01:15 PM"

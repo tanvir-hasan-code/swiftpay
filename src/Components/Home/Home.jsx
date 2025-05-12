@@ -1,9 +1,13 @@
 import React from 'react';
 
 import Banner from '../Banner/Banner';
+import OrganizationSlider from '../Organizations/OrganizationSlider';
 const Home = () => {
   return (
-    <Banner/>
+    <div className='min-h-screen'>
+      <Banner/>
+      <OrganizationSlider/>
+    </div>
   );
 };
 

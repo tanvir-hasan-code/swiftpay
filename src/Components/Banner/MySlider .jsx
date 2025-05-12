@@ -5,7 +5,6 @@ import "swiper/css";
 import "swiper/css/navigation";
 import { ToastContainer, toast } from "react-toastify";
 import { Link } from "react-router";
-import 'react-toastify/dist/ReactToastify.css';
 
 const MySlider = () => {
   const [data, setData] = useState([]);

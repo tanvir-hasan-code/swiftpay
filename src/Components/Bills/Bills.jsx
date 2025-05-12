@@ -25,10 +25,10 @@ const Bills = () => {
 
   return (
     <div>
-      <h1 className="font-bold text-2xl md:text-3xl lg:text-4xl my-3 text-center">
+      <h1 className="font-bold text-2xl md:text-3xl lg:text-4xl md:my-5 text-center">
         Bills
       </h1>
-			  <div>
+			  <div className="grid gap-5 my-8">
 				  {
 					  bills.map(bill =><BillCard bill={bill} key={bill.id}></BillCard>)
 				  }

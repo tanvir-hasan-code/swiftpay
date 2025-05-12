@@ -1,4 +1,4 @@
-import { createBrowserRouter } from "react-router";
+import { createBrowserRouter, Link } from "react-router";
 import Root from "../Root/Root";
 import Home from '../Components/Home/Home'
 import Bills from "../Components/Bills/Bills";
@@ -8,6 +8,8 @@ import ForgetPassword from "../Components/signInOrSignUp/ForgetPassword/ForgetPa
 import Login from '../Components/signInOrSignUp/Login/Login'
 import PrivateRoutes from "../Layouts/PrivateRoutes/PrivateRoutes";
 import UpdateProfile from "../Pages/Profile/UpdateProfile";
+import { IoMdArrowRoundBack } from "react-icons/io";
+import SeeDetailsCard from "../Components/Bills/SeeDetailsCard/seeDetailsCard";
 
 const router = createBrowserRouter([
 	{
@@ -43,8 +45,15 @@ const router = createBrowserRouter([
 				element: <PrivateRoutes><UpdateProfile/></PrivateRoutes>
 			},
 			{
+				path: '/bill-details/:id',
+				element: <PrivateRoutes><SeeDetailsCard/></PrivateRoutes>
+			},
+			{
 				path: "/*",
-				element:<p className="font-bold text-2xl text-center my-44">Page Not Found 404</p>
+				element: <div className="card min-h-screen flex items-center justify-center space-y-4">
+					<p className="font-bold text-2xl text-center">Page Not Found 404</p>
+					<Link className="btn btn-primary mx-auto flex w-fit" to={'/'}><IoMdArrowRoundBack/> Go To Home </Link>
+				</div>
 			}
 		]
 	}

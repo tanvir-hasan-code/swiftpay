@@ -12,7 +12,9 @@ const Banner = () => {
 
 
 	return (
-    <MySlider/>
+    <div className='min-h-screen'>
+      <MySlider/>
+    </div>
 	);
 };
 

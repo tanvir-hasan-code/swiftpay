@@ -26,7 +26,7 @@ const Register = () => {
         }).then(() => {
           toast('Registration Successfully!')
           window.location.reload();
-          setTimeout(() => navigate('/'), 2000)
+          setTimeout(() => navigate('/'), 3000)
         }).catch(error => {
           toast.error('Profile Update Failed')
           setError(error.message);

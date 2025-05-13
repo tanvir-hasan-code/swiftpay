@@ -34,7 +34,7 @@ const OrganizationSlider = () => {
         spaceBetween={20}
         breakpoints={{
           0: {
-            slidesPerView: 1,
+            slidesPerView: 2,
           },
           640: {
             slidesPerView: 2,
@@ -47,14 +47,12 @@ const OrganizationSlider = () => {
         {data.map((slide) => (
           <SwiperSlide key={slide.id}>
             <div className="relative w-full aspect-[16/7] overflow-hidden rounded-lg">
-              {/* Image */}
               <img
                 src={slide.icon}
                 alt={slide.title}
                 className="w-full h-full object-cover"
               />
 
-              {/* Gradient Overlay */}
             </div>
           </SwiperSlide>
         ))}

@@ -15,7 +15,7 @@ const Login = () => {
     signInUser(email, password)
       .then((result) => {
         console.log(result)
-        toast('User Login Successfully!')
+        toast('User Login Successfully!' + result.user.displayName)
         setTimeout(()=>navigate('/'), 2000)
       })
       .catch((error) => {

@@ -11,6 +11,7 @@ import UpdateProfile from "../Pages/Profile/UpdateProfile";
 import { IoMdArrowRoundBack } from "react-icons/io";
 import SeeDetailsCard from "../Components/Bills/SeeDetailsCard/seeDetailsCard";
 
+
 const router = createBrowserRouter([
 	{
 		path: '/',

@@ -42,7 +42,7 @@ const Navbar = () => {
             src={logo}
             alt="Logo-Image"
           />
-          <a className="btn btn-ghost text-2xl text-green-500 font-bold">
+          <a className="btn btn-ghost text-xl md:text-2xl text-green-500 font-bold">
             SwiftPay
           </a>
         </div>
@@ -67,7 +67,7 @@ const Navbar = () => {
               className="dropdown-content menu bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm"
             >
               <li>
-                <p className="text-xl">Balance: <span className="font-bold">10000 $</span></p>
+                <p className="text-md md:text-lg">Balance: <span className="font-bold">10000 $</span></p>
               </li>
               <li>
               <button onClick={()=>{logOut()}} className="btn btn-warning">SignOut</button>
@@ -75,11 +75,11 @@ const Navbar = () => {
             </ul>
           </div>
         ) : (
-          <span className="flex gap-2">
-            <Link className="btn bg-green-500 text-white" to={"/register"}>
+          <span className="flex gap-1 md:gap-2 items-center">
+            <Link className="btn bg-green-500 text-white btn-sm" to={"/register"}>
               Register
             </Link>
-            <Link className="btn bg-green-500 text-white" to={"/login"}>
+            <Link className="btn bg-green-500 text-white btn-sm" to={"/login"}>
               Login
             </Link>
           </span>

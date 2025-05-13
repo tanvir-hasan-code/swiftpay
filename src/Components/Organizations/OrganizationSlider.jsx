@@ -26,37 +26,38 @@ const OrganizationSlider = () => {
         our technology, values, and quality services. Together, we are building
         a smarter, more promising future.
       </p>
-      <Swiper
-        modules={[Navigation, Autoplay]}
-        navigation
-        autoplay={{ delay: 2000, disableOnInteraction: false }}
-        loop={true}
-        spaceBetween={20}
-        breakpoints={{
-          0: {
-            slidesPerView: 2,
-          },
-          640: {
-            slidesPerView: 2,
-          },
-          1024: {
-            slidesPerView: 4,
-          },
-        }}
-      >
-        {data.map((slide) => (
-          <SwiperSlide key={slide.id}>
-            <div className="relative w-full aspect-[16/7] overflow-hidden rounded-lg">
-              <img
-                src={slide.icon}
-                alt={slide.title}
-                className="w-full h-full object-cover"
-              />
-
-            </div>
-          </SwiperSlide>
-        ))}
-      </Swiper>
+      {data.length > 0 && (
+        <Swiper
+          modules={[Navigation, Autoplay]}
+          navigation
+          autoplay={{ delay: 2000, disableOnInteraction: false }}
+          loop={true}
+          spaceBetween={20}
+          breakpoints={{
+            0: {
+              slidesPerView: 2,
+            },
+            640: {
+              slidesPerView: 2,
+            },
+            1024: {
+              slidesPerView: 4,
+            },
+          }}
+        >
+          {data.map((slide) => (
+            <SwiperSlide key={slide.id}>
+              <div className="relative w-full aspect-[16/7] overflow-hidden rounded-lg">
+                <img
+                  src={slide.icon}
+                  alt={slide.title}
+                  className="w-full h-full object-cover"
+                />
+              </div>
+            </SwiperSlide>
+          ))}
+        </Swiper>
+      )}
       <ToastContainer />
     </div>
   );

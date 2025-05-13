@@ -19,14 +19,16 @@ const Register = () => {
     createUser(email, password)
       .then((result) => {
         const user = result.user;
-        console.log(result)
         updateProfile(user, {
           displayName: name,
           photoURL: photo
         }).then(() => {
           toast('Registration Successfully!')
-          window.location.reload();
-          setTimeout(() => navigate('/'), 3000)
+          
+          setTimeout(() => {
+            navigate('/')
+            window.location.reload();
+          }, 2000)
         }).catch(error => {
           toast.error('Profile Update Failed')
           setError(error.message);

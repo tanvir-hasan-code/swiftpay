@@ -56,7 +56,7 @@ const Navbar = () => {
         {user ? (
           <div className="dropdown dropdown-end">
             <div tabIndex={0} role="button">
-              <div className="avatar">
+              <div className="avatar avatar-online">
                 <div className="ring-primary ring-offset-base-100 w-10 rounded-full ring-2 ring-offset-2">
                   <img src={photo} alt="No-Photo"/>
                 </div>
@@ -76,10 +76,10 @@ const Navbar = () => {
           </div>
         ) : (
           <span className="flex gap-1 md:gap-2 items-center">
-            <Link className="btn bg-green-500 text-white btn-sm" to={"/register"}>
+            <Link className="btn bg-green-500 text-white btn-sm md:btn-md" to={"/register"}>
               Register
             </Link>
-            <Link className="btn bg-green-500 text-white btn-sm" to={"/login"}>
+            <Link className="btn bg-green-500 text-white btn-sm md:btn-md" to={"/login"}>
               Login
             </Link>
           </span>

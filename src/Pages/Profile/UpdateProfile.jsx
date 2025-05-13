@@ -19,7 +19,7 @@ const UpdateProfile = () => {
 
 		if (!name) {
 			if (!photoURL) {
-			return	toast.error('Please Enter Your Information')
+			return	toast.error('Please Enter Your Valid Information')
 			}
 		}
 

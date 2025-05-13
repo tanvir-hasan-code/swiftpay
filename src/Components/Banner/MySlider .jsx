@@ -30,17 +30,17 @@ const MySlider = () => {
           {data.map((slide) => (
             <SwiperSlide key={slide.id}>
               <div className="relative w-full aspect-[16/7] overflow-hidden rounded-lg">
-                {/* Image */}
+                
                 <img
                   src={slide.image}
                   alt={slide.title}
                   className="w-full h-full object-cover"
                 />
 
-                {/* Gradient Overlay */}
+                
                 <div className="absolute inset-0 bg-black/60"></div>
 
-                {/* Centered Title */}
+               
                 <div className="absolute inset-0 flex flex-col items-center justify-center space-y-1 md:space-y-5 lg:space-y-8">
                   <h2 className="text-2xl md:text-5xl w-[300px] md:w-[600px] lg:w-[800px]  lg:text-6xl font-bold text-white text-center px-4">
                     {slide.title}

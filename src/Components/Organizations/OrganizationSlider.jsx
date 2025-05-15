@@ -43,7 +43,7 @@ const OrganizationSlider = () => {
       {data.length > 0 && (
         <Swiper
           modules={[Navigation, Autoplay]}
-          navigation
+          navigation={false}
           autoplay={{ delay: 2000, disableOnInteraction: false }}
           loop={true}
           spaceBetween={20}

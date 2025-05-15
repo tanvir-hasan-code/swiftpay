@@ -1,0 +1,22 @@
+[
+  {
+    "icon": "FaUserCheck",
+    "title": "Create an Account or Log In",
+    "desc": "Log in or register first to use the service."
+  },
+  {
+    "icon": "FaFileInvoiceDollar",
+    "title": "Select a Bill",
+    "desc": "Choose the bill you want to pay."
+  },
+  {
+    "icon": "FaCreditCard",
+    "title": "Make Payment",
+    "desc": "Complete the payment using your balance or card."
+  },
+  {
+    "icon": "FaReceipt",
+    "title": "Save the Receipt",
+    "desc": "Download or print the payment receipt."
+  }
+]

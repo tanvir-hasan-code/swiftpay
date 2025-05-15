@@ -48,7 +48,7 @@ const OurServices = () => {
 				  <p className="text-green-500">{bill.processing_time}</p>
 				  <div className="flex gap-1 justify-center">
 				  {
-					  bill['payment_methods'].map((bil,index) => <p key={index} className="text-xs lg:text-xs md:text-[0.7rem] bg-green-600 rounded-2xl px-1 text-white">{bil}</p>)
+					  bill['payment_methods'].map((bil,index) => <p key={index} className="text-sm lg:text-xs md:text-[.7rem] bg-green-600 rounded-2xl px-1 text-white">{bil}</p>)
 				  }
 				  </div>
             </div>

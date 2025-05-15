@@ -6,13 +6,15 @@ import OurServices from '../OurServices/OurServices';
 import UserReview from '../UserReview/UserReview';
 import FAQSection from '../FAQ/FAQSection';
 import HowItWork from '../HowItWork/HowItWork';
+import PerformanceHighlights from '../PerformanceHighlights/PerformanceHighlights';
 const Home = () => {
   return (
     <div className='min-h-screen'>
       <Banner/>
       <OrganizationSlider />
       <OurServices />
-      <HowItWork/>
+      <HowItWork />
+      <PerformanceHighlights/>
       <UserReview />
       <FAQSection/>
     </div>

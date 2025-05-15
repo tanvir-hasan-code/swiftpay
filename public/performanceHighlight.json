@@ -1,0 +1,27 @@
+[
+	{
+	  "icon": "FaUsers",
+	  "count": "89",
+	  "suffix": "K",
+	  "label": "Satisfied Users"
+	},
+	{
+	  "icon": "FaMoneyCheckAlt",
+	  "count": "320",
+	  "suffix": "K",
+	  "label": "Payments Completed"
+	},
+	{
+	  "icon": "FaShieldAlt",
+	  "count": "100",
+	  "suffix": "%",
+	  "label": "Secure Transactions"
+	},
+	{
+	  "icon": "FaChartLine",
+	  "count": "99.99",
+	  "suffix": "%",
+	  "label": "Server Uptime"
+	}
+  ]
+  

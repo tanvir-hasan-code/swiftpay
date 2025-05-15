@@ -1,0 +1,48 @@
+[
+	{
+	  "id": 1,
+	  "title": "Water Bill",
+	  "image": "https://www.pngfind.com/pngs/m/67-674338_water-bill-icon-bathroom-rules-sign-for-kids.png",
+	  "description": "Pay your monthly water bills instantly with real-time confirmation and reminders.",
+	  "tag": "24/7 Service",
+	  "processing_time": "Instant",
+	  "payment_methods": ["Bkash", "Nagad", "Visa", "Mastercard"]
+	},
+	{
+	  "id": 2,
+	  "title": "Gas Bill",
+	  "image": "https://cdn-icons-png.flaticon.com/512/421/421467.png",
+	  "description": "Hassle-free gas bill payments with flexible options and timely alerts.",
+	  "tag": "24/7 Service",
+	  "processing_time": "1-2 minutes",
+	  "payment_methods": ["Rocket", "Nagad", "Bank Transfer"]
+	},
+	{
+	  "id": 3,
+	  "title": "Electricity Bill",
+	  "image": "https://cdn-icons-png.flaticon.com/512/7506/7506305.png",
+	  "description": "Securely pay your electricity bills online anytime from home or office.",
+	  "tag": "24/7 Service",
+	  "processing_time": "Instant",
+	  "payment_methods": ["Bkash", "Visa", "Debit Card"]
+	},
+	{
+	  "id": 4,
+	  "title": "Internet Bill",
+	  "image": "https://www.shutterstock.com/image-vector/wifi-router-isolated-icon-wlan-600nw-2226089825.jpg",
+	  "description": "Stay connected with easy and fast internet bill payments on the go.",
+	  "tag": "24/7 Service",
+	  "processing_time": "Instant",
+	  "payment_methods": ["Bkash", "Nagad", "Credit Card"]
+	},
+	{
+	  "id": 5,
+	  "title": "Others",
+	  "image": "https://static.vecteezy.com/system/resources/previews/019/512/145/non_2x/bill-icon-for-your-website-mobile-presentation-and-logo-design-free-vector.jpg",
+	  "description": "Manage various service payments like cable TV, municipality fees, and more.",
+	  "tag": "24/7 Service",
+	  "processing_time": "2-5 minutes",
+	  "payment_methods": ["Bkash", "Nagad", "Mobile Banking"]
+	}
+  ]
+  

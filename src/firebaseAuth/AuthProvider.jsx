@@ -15,6 +15,7 @@ import {
 const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [balance, setBalance] = useState(10000)
 
   const googleProvider = new GoogleAuthProvider();
 
@@ -48,6 +49,8 @@ const AuthProvider = ({ children }) => {
     verifiedEmail,
     forgetPassword,
     logOut,
+    balance,
+    setBalance,
     loading,
   };
 

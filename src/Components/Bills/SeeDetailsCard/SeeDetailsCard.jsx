@@ -1,15 +1,18 @@
-import React, { useEffect, useState } from "react";
+import React, { use, useEffect, useState } from "react";
 import { IoMdArrowRoundBack } from "react-icons/io";
 import { MdFileDownloadDone } from "react-icons/md";
-import { Link, useParams } from "react-router";
+import { Link, useNavigate, useParams } from "react-router";
 import { toast, ToastContainer } from "react-toastify";
+import { AuthContext } from "../../../firebaseAuth/AuthContext";
 
 const SeeDetailsCard = () => {
+  const { setBalance, balance } = use(AuthContext);
   const [loading, setLoading] = useState(true);
   const [data, setData] = useState([]);
   const [paidBills, setPaidBills] = useState(
     JSON.parse(localStorage.getItem("paidBills")) || []
   );
+  const navigate = useNavigate();
   const { id } = useParams();
 
   useEffect(() => {
@@ -44,6 +47,7 @@ const SeeDetailsCard = () => {
   }
 
   const isPaid = paidBills.includes(String(findData.id));
+  
 
   const handlePayBill = (id) => {
     const idStr = String(id);
@@ -52,12 +56,18 @@ const SeeDetailsCard = () => {
       localStorage.setItem("paidBills", JSON.stringify(updated));
       setPaidBills(updated);
       toast.success("Bill added to your bookings!");
+      setTimeout(()=>{navigate('/bills')},1500)
     } else {
       toast.info("You already paid this bill!");
     }
+    handleAmount()
   };
 
   const { icon, bill_type, organization, amount, due_date } = findData;
+  const handleAmount = () => {
+    const mainBalance = balance - amount;
+    return setBalance(mainBalance);
+  }
 
   return (
     <div className="bg-base-300">

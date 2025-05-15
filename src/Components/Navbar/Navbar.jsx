@@ -5,7 +5,7 @@ import logo from "../../assets/logo.png";
 import { AuthContext } from "../../firebaseAuth/AuthContext";
 
 const Navbar = () => {
-  const { user, logOut } = use(AuthContext);
+  const { user, logOut, balance } = use(AuthContext);
   const photo = user?.photoURL || 'https://bauerglobalbrigades.wordpress.com/wp-content/uploads/2018/10/no-photo7.png'
 
   return (
@@ -67,7 +67,7 @@ const Navbar = () => {
               className="dropdown-content menu bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm"
             >
               <li>
-                <p className="text-md md:text-lg">Balance: <span className="font-bold">10000 $</span></p>
+                <p className="text-md md:text-lg">Balance: <span className="font-bold">{balance} $</span></p>
               </li>
               <li>
               <button onClick={()=>{logOut()}} className="btn btn-warning">SignOut</button>

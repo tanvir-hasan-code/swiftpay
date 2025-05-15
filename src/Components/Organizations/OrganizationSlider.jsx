@@ -7,13 +7,27 @@ import { ToastContainer, toast } from "react-toastify";
 
 const OrganizationSlider = () => {
   const [data, setData] = useState([]);
+  const [loading, setLoading] = useState(true);
+
+  
 
   useEffect(() => {
     fetch("/bills.json")
       .then((res) => res.json())
-      .then((data) => setData(data))
+      .then((data) => {
+        setData(data);
+        setLoading(false);
+      })
       .catch((error) => toast.error(error.message));
   }, []);
+
+  if(loading) {
+    return (
+      <div className="flex justify-center items-center min-h-[200px]">
+        <span className="loading loading-spinner text-accent w-10 h-10"></span>
+      </div>
+    );
+  }
 
   return (
     <div className="w-11/12 mx-auto my-3 md:my-6 lg:my-14">

@@ -1,10 +1,10 @@
-import React, { use } from 'react';
+import React, { useContext } from 'react';
 import { NavLink } from 'react-router';
 import './NavbarOption.css'
 import { AuthContext } from '../../firebaseAuth/AuthContext';
 
 const NavbarOption = () => {
-	const { user } = use(AuthContext);
+	const { user } = useContext(AuthContext);
 	return (
 		<div className='grid md:flex md:gap-4  text-xl'>
 			<NavLink to={'/'}>Home</NavLink>

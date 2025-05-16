@@ -1,5 +1,6 @@
 import React, { use, useState } from "react";
 import { Link, useNavigate } from "react-router";
+import { useLocation } from "react-router";
 import { AuthContext } from "../../../firebaseAuth/AuthContext";
 import { toast, ToastContainer } from "react-toastify";
 
@@ -7,6 +8,8 @@ const Login = () => {
   const { signInUser, signInGoogle } = use(AuthContext);
   const navigate = useNavigate();
   const [error, setError] = useState('')
+  const location = useLocation();
+  const from = location.state || '/';
 
   const handleLoginForm = (e) => {
     e.preventDefault();
@@ -16,7 +19,7 @@ const Login = () => {
       .then((result) => {
         console.log(result)
         toast('User Login Successfully!' + result.user.displayName)
-        setTimeout(()=>navigate('/'), 2000)
+        setTimeout(()=>navigate(from), 2000)
       })
       .catch((error) => {
           toast.error("Invalid Login Information.");
@@ -27,7 +30,7 @@ const Login = () => {
     signInGoogle()
       .then((result) => {
         toast('Google Login Successfully'+ result.user.displayName);
-        setTimeout(() => navigate('/'), 2000);
+        setTimeout(() => navigate(from), 2000);
       })
       .catch((error) => setError(error.message));
   };

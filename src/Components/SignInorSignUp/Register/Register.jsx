@@ -1,5 +1,5 @@
 import React, { useContext, useState } from "react";
-import { Link, useNavigate } from "react-router";
+import { Link, useLocation, useNavigate } from "react-router";
 import { AuthContext } from "../../../firebaseAuth/AuthContext";
 import { toast, ToastContainer } from "react-toastify";
 import { updateProfile } from "firebase/auth";
@@ -8,6 +8,8 @@ const Register = () => {
   const { createUser, signInGoogle } = useContext(AuthContext);
   const [error, setError] = useState('')
   const navigate = useNavigate();
+  const location = useLocation();
+  const from = location.state || '/';
 
   const handleRegisterForm = (e) => {
     e.preventDefault();
@@ -26,7 +28,7 @@ const Register = () => {
           toast('Registration Successfully!')
           
           setTimeout(() => {
-            navigate('/')
+            navigate(from)
             window.location.reload();
           }, 2000)
         }).catch(error => {
@@ -40,6 +42,10 @@ const Register = () => {
     signInGoogle().then(result => {
       console.log(result)
       toast('Registration   Successfully!')
+      setTimeout(() => {
+        navigate(from)
+        window.location.reload();
+      }, 2000)
     }
     ).catch((error) => setError(error.message));
   }

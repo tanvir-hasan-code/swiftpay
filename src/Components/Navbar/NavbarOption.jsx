@@ -9,7 +9,7 @@ const NavbarOption = () => {
 		<div className='grid md:flex md:gap-4  text-xl'>
 			<NavLink to={'/'}>Home</NavLink>
 			{user && <span className='grid md:flex md:gap-4'><NavLink to={'/bills'}>Bills</NavLink>
-			<NavLink to={'/profile'}>Profile</NavLink></span>}
+			<NavLink to={'/profile'}>My Profile</NavLink></span>}
 		</div>
 	);
 };
